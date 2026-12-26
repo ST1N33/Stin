@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:05:00.074158+00:00",
+  "generated_at": "2026-12-26T13:55:53.556466+00:00",
   "model_report": {
     "games": 9057,
     "train_games": 7245,
@@ -10,7 +10,68 @@
     "through": "2026-12-24T01:00Z",
     "note": "Chronological holdout, no odds profitability validation; team strength updates are sequential."
   },
-  "games": [],
+  "games": [
+    {
+      "id": "401925784",
+      "date": "2026-12-27T19:00Z",
+      "home": "Duquesne Dukes",
+      "away": "Cleary University Cougars",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.9004919326279063,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-24T01:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401911260",
+      "date": "2026-12-27T20:00Z",
+      "home": "Saint Louis Billikens",
+      "away": "Missouri Baptist Spartans",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.9443932335284846,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-24T01:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401928799",
+      "date": "2026-12-27T20:30Z",
+      "home": "Sam Houston Bearkats",
+      "away": "Our Lady of the Lake Saints",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.8961935310280669,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-24T01:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401920083",
+      "date": "2026-12-27T21:00Z",
+      "home": "George Mason Patriots",
+      "away": "McDaniel Green Terror",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.9097070782975077,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-24T01:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    }
+  ],
   "odds_status": "No verified live moneyline feed connected. No EV picks are published.",
   "methodology": "Pregame Elo and historical win-rate logistic model. Predictions are experimental; no historical ROI validation."
 }
