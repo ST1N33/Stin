@@ -1,556 +1,16 @@
 {
-  "generated_at": "2026-12-28T14:24:03.746835+00:00",
+  "generated_at": "2026-12-29T14:14:21.384246+00:00",
   "model_report": {
-    "games": 9061,
-    "train_games": 7248,
-    "holdout_games": 1813,
-    "holdout_log_loss": 0.5214,
-    "holdout_brier": 0.1738,
-    "holdout_accuracy": 0.743,
-    "through": "2026-12-27T21:00Z",
+    "games": 9096,
+    "train_games": 7276,
+    "holdout_games": 1820,
+    "holdout_log_loss": 0.5132,
+    "holdout_brier": 0.1704,
+    "holdout_accuracy": 0.75,
+    "through": "2026-12-29T03:00Z",
     "note": "Chronological holdout, no odds profitability validation; team strength updates are sequential."
   },
   "games": [
-    {
-      "id": "401926823",
-      "date": "2026-12-28T17:00Z",
-      "home": "Drexel Dragons",
-      "away": "Cairn Highlanders",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.7015431671034161,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401919767",
-      "date": "2026-12-28T17:00Z",
-      "home": "Fairleigh Dickinson Knights",
-      "away": "Manhattanville Valiants",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.7372706854193568,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401923267",
-      "date": "2026-12-28T18:00Z",
-      "home": "Florida Atlantic Owls",
-      "away": "St. Thomas (FL) Bobcats",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.7176850682872257,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401927356",
-      "date": "2026-12-28T19:00Z",
-      "home": "North Carolina Central Eagles",
-      "away": "Truett McConnell Bears",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.6814830485141182,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401922289",
-      "date": "2026-12-28T19:00Z",
-      "home": "South Carolina Upstate Spartans",
-      "away": "Virginia Lynchburg Dragons",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.8882434579898942,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401922216",
-      "date": "2026-12-28T19:00Z",
-      "home": "Florida Gulf Coast Eagles",
-      "away": "Florida Tech Panthers",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.6379188606901768,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401920884",
-      "date": "2026-12-28T19:00Z",
-      "home": "Jacksonville Dolphins",
-      "away": "Fort Lauderdale Eagles",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.7934200701734314,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401911269",
-      "date": "2026-12-28T19:00Z",
-      "home": "St. Bonaventure Bonnies",
-      "away": "Roberts Wesleyan Redhawks",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.8673551693609064,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401928393",
-      "date": "2026-12-28T20:00Z",
-      "home": "Grambling Tigers",
-      "away": "College of Biblical Studies Ambassadors",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.9067428140271506,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401928363",
-      "date": "2026-12-28T20:00Z",
-      "home": "Southern Jaguars",
-      "away": "Southern New Orleans Knights",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.8106816982916641,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401925716",
-      "date": "2026-12-28T20:00Z",
-      "home": "Winthrop Eagles",
-      "away": "Morris Hornets",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.8642000231995464,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401926866",
-      "date": "2026-12-28T22:00Z",
-      "home": "UNC Wilmington Seahawks",
-      "away": "Columbia (SC) Fighting Koalas",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.9611612096141383,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401922053",
-      "date": "2026-12-28T22:00Z",
-      "home": "Longwood Lancers",
-      "away": "Lynchburg Hornets",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.7986220804290473,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401917590",
-      "date": "2026-12-28T22:00Z",
-      "home": "Portland Pilots",
-      "away": "Evergreen State Geoducks",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.835594982522563,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401911388",
-      "date": "2026-12-28T22:00Z",
-      "home": "Old Dominion Monarchs",
-      "away": "Charleston Southern Buccaneers",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.6931803009012093,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401926861",
-      "date": "2026-12-28T23:00Z",
-      "home": "Towson Tigers",
-      "away": "Johns Hopkins Blue Jays",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.7321073669890903,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401921041",
-      "date": "2026-12-29T00:00Z",
-      "home": "Ole Miss Rebels",
-      "away": "Jackson State Tigers",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.8649976028151642,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401911400",
-      "date": "2026-12-29T00:00Z",
-      "home": "Kentucky Wildcats",
-      "away": "Gardner-Webb Runnin' Bulldogs",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.9403090935748273,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401930569",
-      "date": "2026-12-29T00:00Z",
-      "home": "South Alabama Jaguars",
-      "away": "Mobile Rams",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.845295245994138,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401929454",
-      "date": "2026-12-29T00:00Z",
-      "home": "James Madison Dukes",
-      "away": "Notre Dame (MD) Gators",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.9226460680449671,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401928350",
-      "date": "2026-12-29T00:00Z",
-      "home": "Presbyterian Blue Hose",
-      "away": "Columbia International Rams",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.8386283886220112,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401920421",
-      "date": "2026-12-29T00:00Z",
-      "home": "High Point Panthers",
-      "away": "Pfeiffer Falcons",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.9685979639164064,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401921138",
-      "date": "2026-12-29T00:30Z",
-      "home": "Texas Tech Red Raiders",
-      "away": "Mississippi Valley State Delta Devils",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.9657131596440947,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401928803",
-      "date": "2026-12-29T00:30Z",
-      "home": "Western Kentucky Hilltoppers",
-      "away": "Bethel (TN) Wildcats",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.8890847160254879,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401917946",
-      "date": "2026-12-29T00:30Z",
-      "home": "Central Arkansas Bears",
-      "away": "Stetson Hatters",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.8910428469242025,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401906799",
-      "date": "2026-12-29T00:30Z",
-      "home": "Mississippi State Bulldogs",
-      "away": "Campbell Fighting Camels",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.690682243012413,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401921814",
-      "date": "2026-12-29T01:00Z",
-      "home": "LSU Tigers",
-      "away": "Washington State Cougars",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.8507308740573646,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401927870",
-      "date": "2026-12-29T01:00Z",
-      "home": "Northern Arizona Lumberjacks",
-      "away": "Benedictine Mesa Redhawks",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.6657484712165869,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401923398",
-      "date": "2026-12-29T01:00Z",
-      "home": "Southern Indiana Screaming Eagles",
-      "away": "Brescia Bearcats",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.760962679049353,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401922258",
-      "date": "2026-12-29T01:00Z",
-      "home": "Tarleton State Texans",
-      "away": "West Florida Argonauts",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.8276745859411798,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401917959",
-      "date": "2026-12-29T01:00Z",
-      "home": "Austin Peay Governors",
-      "away": "UT Southern Firehawks",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.8884890106679674,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401906814",
-      "date": "2026-12-29T01:00Z",
-      "home": "Oklahoma Sooners",
-      "away": "UL Monroe Warhawks",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.9254842082753683,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401909749",
-      "date": "2026-12-29T02:00Z",
-      "home": "Arizona Wildcats",
-      "away": "Incarnate Word Cardinals",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.9632408341461292,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401922027",
-      "date": "2026-12-29T02:00Z",
-      "home": "Idaho State Bengals",
-      "away": "Northwest Indian RedHawks",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.8299818880625798,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401911530",
-      "date": "2026-12-29T02:00Z",
-      "home": "UC Davis Aggies",
-      "away": "Pacific Union Pioneers",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.8801294620943033,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401924726",
-      "date": "2026-12-29T03:00Z",
-      "home": "Washington Huskies",
-      "away": "Cornell Big Red",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.6187892328153379,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
     {
       "id": "401918095",
       "date": "2026-12-29T17:00Z",
@@ -560,9 +20,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.4483856022636526,
+        "home_win_probability": 0.448600099493752,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -575,9 +35,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8800923577518937,
+        "home_win_probability": 0.87984184670174,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -590,9 +50,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8287654981466104,
+        "home_win_probability": 0.8284429542148788,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -605,9 +65,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.6096762663665019,
+        "home_win_probability": 0.6096675199848492,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -620,9 +80,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.7904238661788516,
+        "home_win_probability": 0.790130151710404,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -635,9 +95,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.7122664182458268,
+        "home_win_probability": 0.7120315727464027,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -650,9 +110,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.5432536933237943,
+        "home_win_probability": 0.5433777760164369,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -665,9 +125,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.7365853919214305,
+        "home_win_probability": 0.7364031505985812,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -680,9 +140,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8044385070584577,
+        "home_win_probability": 0.8042024750116796,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -695,9 +155,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8671987815692032,
+        "home_win_probability": 0.8668931811866246,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -710,9 +170,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.660968247705523,
+        "home_win_probability": 0.6608260008115735,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -725,9 +185,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.7189827451079668,
+        "home_win_probability": 0.7187174191704262,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -740,9 +200,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8495694826659882,
+        "home_win_probability": 0.8493242771243331,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -755,9 +215,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8688693537658596,
+        "home_win_probability": 0.8686329073437593,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -770,9 +230,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8127218855233208,
+        "home_win_probability": 0.8124895767548197,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -785,9 +245,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8444638509022392,
+        "home_win_probability": 0.8442057002776023,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -800,9 +260,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.9154879743759381,
+        "home_win_probability": 0.9152381184073325,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -815,9 +275,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.7016284533292958,
+        "home_win_probability": 0.7015064482925902,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -830,9 +290,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.7563652587813097,
+        "home_win_probability": 0.756168695019808,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -845,9 +305,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.6870449789234134,
+        "home_win_probability": 0.6868671698392289,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -860,9 +320,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8194524207185226,
+        "home_win_probability": 0.8191402096510167,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -875,9 +335,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8706909556836377,
+        "home_win_probability": 0.87258708286425,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -890,9 +350,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.39250453721220085,
+        "home_win_probability": 0.39282335179114464,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -905,9 +365,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.5909408021696565,
+        "home_win_probability": 0.5909745997268575,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -920,9 +380,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8016682395553695,
+        "home_win_probability": 0.8014557990217166,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -935,9 +395,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8854645051568649,
+        "home_win_probability": 0.8852377557909168,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -950,9 +410,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.9712209722578193,
+        "home_win_probability": 0.9710686100956262,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -965,9 +425,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8771002167619115,
+        "home_win_probability": 0.8708882461214692,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -980,9 +440,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8427986064089249,
+        "home_win_probability": 0.8424888770533437,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -995,9 +455,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8672350159342996,
+        "home_win_probability": 0.8669114847683042,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1010,9 +470,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8539662141435653,
+        "home_win_probability": 0.8536529333185335,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1025,9 +485,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.3562117826969079,
+        "home_win_probability": 0.35661656871624614,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1040,9 +500,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.6432541409112748,
+        "home_win_probability": 0.6431831395576844,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1055,9 +515,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8136751971268332,
+        "home_win_probability": 0.8134195259989484,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1070,9 +530,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.566309525328409,
+        "home_win_probability": 0.5663449637654754,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1085,9 +545,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.7498169112048052,
+        "home_win_probability": 0.7496444368497798,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1100,9 +560,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.5783572047370676,
+        "home_win_probability": 0.578416351212288,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1115,9 +575,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8229158344173806,
+        "home_win_probability": 0.8226029249173432,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1130,24 +590,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.6032735525213303,
+        "home_win_probability": 0.6032552659769724,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
-        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
-      }
-    },
-    {
-      "id": "401911067",
-      "date": "2026-12-30T00:00Z",
-      "home": "Massachusetts Minutemen",
-      "away": "Akron Zips",
-      "status": "STATUS_SCHEDULED",
-      "home_score": null,
-      "away_score": null,
-      "prediction": {
-        "home_win_probability": 0.4037774691616306,
-        "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1160,9 +605,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8446752462973227,
+        "home_win_probability": 0.8443372373305795,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1175,9 +620,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.9434946980826502,
+        "home_win_probability": 0.943755672939263,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1190,9 +635,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8944964955628752,
+        "home_win_probability": 0.8942248478667378,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1205,9 +650,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.9143424082255707,
+        "home_win_probability": 0.9140899226277112,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1220,9 +665,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8633328549430359,
+        "home_win_probability": 0.8630069242673155,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1235,9 +680,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.9089365979185531,
+        "home_win_probability": 0.9087126618422107,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1250,9 +695,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8161377825573933,
+        "home_win_probability": 0.8158951861009546,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1265,9 +710,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.9647039158482269,
+        "home_win_probability": 0.964554048989314,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1280,9 +725,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.9018263697253414,
+        "home_win_probability": 0.9016008807987652,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1295,9 +740,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.7885021850897623,
+        "home_win_probability": 0.788285718024042,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1310,9 +755,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8625941858920638,
+        "home_win_probability": 0.8623354229563278,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1325,9 +770,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8164745705914034,
+        "home_win_probability": 0.8162353353170196,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1340,9 +785,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.7674434927338094,
+        "home_win_probability": 0.7672246601635194,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1355,9 +800,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.3760419106962858,
+        "home_win_probability": 0.37638659383504797,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1370,9 +815,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8326208891704514,
+        "home_win_probability": 0.8323566624853832,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1385,9 +830,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8946093144002976,
+        "home_win_probability": 0.8943571430957981,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1400,9 +845,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.9303894733265119,
+        "home_win_probability": 0.9301449076765238,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1415,9 +860,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8623992441648836,
+        "home_win_probability": 0.8621376979552958,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1430,9 +875,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.9539031231253342,
+        "home_win_probability": 0.9536973354782687,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1445,9 +890,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.6480990139026704,
+        "home_win_probability": 0.6480369315255115,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1460,9 +905,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.9317227913073504,
+        "home_win_probability": 0.9315115896772582,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1475,9 +920,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.738413979600877,
+        "home_win_probability": 0.7382171521090698,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1490,9 +935,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8369975461981833,
+        "home_win_probability": 0.83676891402965,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1505,9 +950,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8110896530539273,
+        "home_win_probability": 0.8108656329203398,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1520,9 +965,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.849218149695601,
+        "home_win_probability": 0.8489659379953435,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1535,9 +980,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.9299277433553024,
+        "home_win_probability": 0.9296809913495987,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1550,9 +995,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.836578986105946,
+        "home_win_probability": 0.8362539742643313,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1565,9 +1010,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8312285612253227,
+        "home_win_probability": 0.8309783138757219,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1580,9 +1025,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8312814783740785,
+        "home_win_probability": 0.8310388051202681,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1595,9 +1040,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.6139140868767927,
+        "home_win_probability": 0.6138541672699304,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1610,9 +1055,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.7493865252679656,
+        "home_win_probability": 0.7492090980132592,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1625,9 +1070,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.7050305604089977,
+        "home_win_probability": 0.7048982180321623,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1640,9 +1085,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.5253247691008757,
+        "home_win_probability": 0.5254816779601661,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1655,9 +1100,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.7038916673713933,
+        "home_win_probability": 0.7037101891519006,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1670,9 +1115,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.9127636030498324,
+        "home_win_probability": 0.9125184120828899,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1685,9 +1130,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.8123493761004493,
+        "home_win_probability": 0.8121128433975472,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1700,9 +1145,9 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.7812928632353136,
+        "home_win_probability": 0.7810545970595116,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     },
@@ -1715,9 +1160,774 @@
       "home_score": null,
       "away_score": null,
       "prediction": {
-        "home_win_probability": 0.7740938128383812,
+        "home_win_probability": 0.7738893797541777,
         "model": "elo_logistic_v1",
-        "trained_through": "2026-12-27T21:00Z",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401925736",
+      "date": "2026-12-30T17:00Z",
+      "home": "Michigan Wolverines",
+      "away": "Toledo Rockets",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.8809501164823298,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401911837",
+      "date": "2026-12-30T18:00Z",
+      "home": "Western Carolina Catamounts",
+      "away": "Chattanooga Mocs",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.7187200330740317,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401926066",
+      "date": "2026-12-30T19:00Z",
+      "home": "Nebraska Cornhuskers",
+      "away": "New Haven Chargers",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.9144589622751158,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401929052",
+      "date": "2026-12-30T19:00Z",
+      "home": "Western Illinois Leathernecks",
+      "away": "Culver Stockton Wildcats",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.5261637976049939,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401927750",
+      "date": "2026-12-30T19:00Z",
+      "home": "Rice Owls",
+      "away": "Temple Owls",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.6510966328341684,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401921291",
+      "date": "2026-12-30T19:00Z",
+      "home": "Holy Cross Crusaders",
+      "away": "Army Black Knights",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.6110893577604423,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401921271",
+      "date": "2026-12-30T19:00Z",
+      "home": "Loyola Maryland Greyhounds",
+      "away": "Boston University Terriers",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.4771739946004497,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401918097",
+      "date": "2026-12-30T19:00Z",
+      "home": "Notre Dame Fighting Irish",
+      "away": "Stanford Cardinal",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.5848692069635625,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401921891",
+      "date": "2026-12-30T21:00Z",
+      "home": "Ohio State Buckeyes",
+      "away": "Oregon Ducks",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.802659890951435,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401921248",
+      "date": "2026-12-30T21:00Z",
+      "home": "Navy Midshipmen",
+      "away": "Lafayette Leopards",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.8911942813114064,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401920580",
+      "date": "2026-12-30T21:00Z",
+      "home": "DePaul Blue Demons",
+      "away": "Seton Hall Pirates",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.5300601921025659,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401918096",
+      "date": "2026-12-30T21:00Z",
+      "home": "North Carolina Tar Heels",
+      "away": "California Golden Bears",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.7074362249010642,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401924926",
+      "date": "2026-12-30T21:30Z",
+      "home": "Lehigh Mountain Hawks",
+      "away": "American University Eagles",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.6837680312006746,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401920581",
+      "date": "2026-12-30T23:00Z",
+      "home": "Providence Friars",
+      "away": "St. John's Red Storm",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.3424116217236206,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401921892",
+      "date": "2026-12-30T23:00Z",
+      "home": "Purdue Boilermakers",
+      "away": "USC Trojans",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.7202854660997701,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401919216",
+      "date": "2026-12-30T23:00Z",
+      "home": "Youngstown State Penguins",
+      "away": "Northern Illinois Huskies",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.7457511359733388,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401911838",
+      "date": "2026-12-30T23:00Z",
+      "home": "Wofford Terriers",
+      "away": "Tennessee Tech Golden Eagles",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.6696676176464574,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401911836",
+      "date": "2026-12-30T23:00Z",
+      "home": "VMI Keydets",
+      "away": "Furman Paladins",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.3075589256260164,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401911835",
+      "date": "2026-12-30T23:00Z",
+      "home": "Mercer Bears",
+      "away": "East Tennessee State Buccaneers",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.5694401181122931,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401911067",
+      "date": "2026-12-30T23:00Z",
+      "home": "Massachusetts Minutemen",
+      "away": "Akron Zips",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.4040720439487738,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401929422",
+      "date": "2026-12-31T00:00Z",
+      "home": "Florida A&M Rattlers",
+      "away": "Thomas Night Hawks",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.5190965850008538,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401927339",
+      "date": "2026-12-31T00:00Z",
+      "home": "Fordham Rams",
+      "away": "Saint Louis Billikens",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.5273274914695049,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401927338",
+      "date": "2026-12-31T00:00Z",
+      "home": "George Mason Patriots",
+      "away": "Richmond Spiders",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.8412572986188345,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401927337",
+      "date": "2026-12-31T00:00Z",
+      "home": "Saint Joseph's Hawks",
+      "away": "Rhode Island Rams",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.7779227936359062,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401927336",
+      "date": "2026-12-31T00:00Z",
+      "home": "Dayton Flyers",
+      "away": "La Salle Explorers",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.8533802538145531,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401927334",
+      "date": "2026-12-31T00:00Z",
+      "home": "Duquesne Dukes",
+      "away": "Davidson Wildcats",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.5801106838592028,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401925667",
+      "date": "2026-12-31T00:00Z",
+      "home": "Alabama State Hornets",
+      "away": "Talladega Tornadoes",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.48976630956625394,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401920780",
+      "date": "2026-12-31T00:00Z",
+      "home": "Bucknell Bison",
+      "away": "Colgate Raiders",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.4745381404041782,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401919219",
+      "date": "2026-12-31T00:00Z",
+      "home": "Purdue Fort Wayne Mastodons",
+      "away": "Robert Morris Colonials",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.6778833847545389,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401919218",
+      "date": "2026-12-31T00:00Z",
+      "home": "Cleveland State Vikings",
+      "away": "Wright State Raiders",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.40168756539315503,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401919217",
+      "date": "2026-12-31T00:00Z",
+      "home": "Northern Kentucky Norse",
+      "away": "IU Indianapolis Jaguars",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.8553826821416639,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401919215",
+      "date": "2026-12-31T00:00Z",
+      "home": "Detroit Mercy Titans",
+      "away": "Milwaukee Panthers",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.7907267371442622,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401919214",
+      "date": "2026-12-31T00:00Z",
+      "home": "Oakland Golden Grizzlies",
+      "away": "Green Bay Phoenix",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.5441406285252741,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401911834",
+      "date": "2026-12-31T00:00Z",
+      "home": "UNC Greensboro Spartans",
+      "away": "The Citadel Bulldogs",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.7249246017344654,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401918098",
+      "date": "2026-12-31T00:30Z",
+      "home": "Georgia Tech Yellow Jackets",
+      "away": "Duke Blue Devils",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.21616648370948605,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401927748",
+      "date": "2026-12-31T00:30Z",
+      "home": "UAB Blazers",
+      "away": "Tulane Green Wave",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.7285749944664763,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401926160",
+      "date": "2026-12-31T00:30Z",
+      "home": "Samford Bulldogs",
+      "away": "Covenant Fighting Scots",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.8432892979711814,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401927751",
+      "date": "2026-12-31T01:00Z",
+      "home": "Tulsa Golden Hurricane",
+      "away": "South Florida Bulls",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.725147788485069,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401927340",
+      "date": "2026-12-31T01:00Z",
+      "home": "St. Bonaventure Bonnies",
+      "away": "VCU Rams",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.46442535055566925,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401927335",
+      "date": "2026-12-31T01:00Z",
+      "home": "Loyola Chicago Ramblers",
+      "away": "George Washington Revolutionaries",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.42115451298366297,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401925644",
+      "date": "2026-12-31T01:00Z",
+      "home": "Alabama A&M Bulldogs",
+      "away": "William Carey Crusaders",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.8693277706276493,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401922245",
+      "date": "2026-12-31T01:00Z",
+      "home": "Little Rock Trojans",
+      "away": "Stetson Hatters",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.7069720359957624,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401920899",
+      "date": "2026-12-31T01:00Z",
+      "home": "Wisconsin Badgers",
+      "away": "Colorado State Rams",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.7179208929931277,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401920579",
+      "date": "2026-12-31T01:00Z",
+      "home": "Georgetown Hoyas",
+      "away": "Xavier Musketeers",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.6698698463964378,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401918099",
+      "date": "2026-12-31T01:00Z",
+      "home": "Virginia Tech Hokies",
+      "away": "Louisville Cardinals",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.6380802964884186,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401921017",
+      "date": "2026-12-31T01:30Z",
+      "home": "Kansas City Roos",
+      "away": "Lincoln (MO) Blue Tigers",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.616813829637481,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401929414",
+      "date": "2026-12-31T02:00Z",
+      "home": "North Dakota Fighting Hawks",
+      "away": "Minnesota Morris Cougars",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.6946682112091758,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401911577",
+      "date": "2026-12-31T02:00Z",
+      "home": "UT Martin Skyhawks",
+      "away": "Morehead State Eagles",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.7313216710817965,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401911563",
+      "date": "2026-12-31T02:00Z",
+      "home": "SIU Edwardsville Cougars",
+      "away": "Lindenwood Lions",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.7227053720916381,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401927749",
+      "date": "2026-12-31T02:30Z",
+      "home": "Memphis Tigers",
+      "away": "East Carolina Pirates",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.7748038801498186,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
+        "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
+      }
+    },
+    {
+      "id": "401929195",
+      "date": "2026-12-31T03:00Z",
+      "home": "Oregon State Beavers",
+      "away": "Western Oregon Wolves",
+      "status": "STATUS_SCHEDULED",
+      "home_score": null,
+      "away_score": null,
+      "prediction": {
+        "home_win_probability": 0.8685910714787658,
+        "model": "elo_logistic_v1",
+        "trained_through": "2026-12-29T03:00Z",
         "warning": "Ratings reflect training data cutoff, not necessarily current rosters or season."
       }
     }
